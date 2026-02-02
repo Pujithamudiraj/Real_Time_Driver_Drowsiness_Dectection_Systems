@@ -181,10 +181,9 @@ Websites referred:
 
 ## Author
 
-**Anshuman Srivastava**
+**Pujitha Mudiraj**
 
-* Twitter: [@Anshuman_121](https://twitter.com/Anshuman_121)
-* Github: [@AnshumanSrivastava108](https://github.com/AnshumanSrivastava108)
-* LinkedIn: [@AnshumanSrivastava108](https://www.linkedin.com/in/anshumansrivastava108)
+* Github: [@Pujithamudiraj](https://github.com/Pujithamudiraj)
+* LinkedIn: [@Pujitha Mudiraj](https://www.linkedin.com/in/pujitha-mudiraj-bb2409283)
 
 
